@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="ISO-8859-1">
+<title>Covid Vaccination Preference Survey</title>
+<script src="myscript.js">
+</script>
+</head>
+<body>
+<span id="sp1"></span>
+<h1 style="text-align:center;">Covid Vaccination Preference Survey</h1>
+
+<form name="frm" method= "post" >
+ <table align="center" >
+  <tr><td>Name </td><td><input style="margin-left:18px" type="text" name="nm" id="nm" placeholder="enter name" autofocus required minlength="6"></td><td><p id="nmerr"></p></td></tr>
+  <br/>
+  <tr><td>Gender </td><td><input style="margin-left:18px" type="text" name="gender" id="gender" placeholder="enter gender" required></td><td><p id="gerr"></p></td></tr>
+  
+  <br/>
+  <tr><td>Age</td><td><input style="margin-left:18px" type="number" name="age" id="age" autofocus required min="18" max="60" required></td><td><p id="aerr"></p></td></tr>
+  <br/>
+  <tr><td>Preference</td><td><input type="radio" name="preference" id="covaxin" value="covaxin"><label for="covaxin">Covaxin</label>
+               <input type="radio" name="preference" id="covishield" value="covishield" checked><label for="covishield">Covishield</label>
+               </td><td><p id="perr"></p></td></tr>
+  <br/>          
+               
+               
+  </table>
+  <button type="button" style="background-color:aqua;margin:auto;border:1px solid blue;font-weight : bold;
+					font-size: 25px;display:block"onclick="validateData()"value="submit">Submit</button>
+  
+</form>
+<br/>
+<div id="mydata" align="center">
+Display details:
+<br/>
+</div>
+<br/>
+<button type="button" name="btn" onclick="getData()">getJSON DATA</button>
+<div id="mydiv">
+
+</div>
+</body>
+</html>
